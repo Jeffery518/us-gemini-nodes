@@ -4,159 +4,157 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-- ip: 172.16.0.2/32
-  ipv6: 2606:4700:110:8e4e:939b:b987:39aa:c46c/128
-  mtu: 1280
-  name: 🇺🇸US_74|22.6MB/s|9%|GM-US
-  port: 4198
-  private-key: OEysS/3kryZt7O/RobQFlmPatDWuUl9bwef0IoMX/Uo=
-  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-  reserved:
-  - 0
-  - 0
-  - 0
-  server: 8.6.112.200
-  type: wireguard
-  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇬🇧GB_3|3.8MB/s|50%|GM-PK
+  password: n87cM0Lv7Y3T
+  port: 443
+  server: 66.163.117.245
+  type: ss
 - cipher: aes-256-gcm
-  name: 🇺🇸US_75|2.5MB/s|0%|GM-GB
+  name: 🇭🇰HK_11|1.3MB/s|63%|GM-GB
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.44.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇸🇬SG_16|1.3MB/s|50%
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.47
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇺🇸US_88|4.4MB/s|0%|GM-GB
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 176.126.194.45
   type: ss
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_76|5.6MB/s|52%|GM-US
-  port: 1270
-  server: 45.43.206.17
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🇺🇸US_77|5.6MB/s|91%|GM-US
+  name: 🇺🇸US_89|4.6MB/s|33%|GM-US
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.64.138.108
+  server: 38.91.101.204
   type: ss
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_78|6.6MB/s|80%|GM-US
-  port: 11371
-  server: 185.155.103.6
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_79|5.3MB/s|70%|GM-US
-  port: 1270
-  server: 162.251.61.16
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alpn:
   - h3
-  name: 🇸🇬SG_14|2.5MB/s|0%
+  name: 🇸🇬SG_17|2.4MB/s|0%
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
   server: 66.90.116.144
   sni: app.streamru30.net
   tls: false
   type: hysteria2
-- name: 🇰🇷KR_10|1.3MB/s|2%
-  network: ws
-  port: 25555
-  server: 152.69.226.63
-  tls: false
-  type: vless
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  ws-opts:
-    path: /
-- down: ''
-  fingerprint: ''
-  name: 🇹🇼TW_3|2.3MB/s|0%|GM-TW
-  obfs: ''
-  obfs-password: ''
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: '443'
-  server: vpn-tw-002.fastervpn.world
+- client-fingerprint: chrome
+  name: 🇹🇼TW_6|1.7MB/s|0%|GM-TW
+  password: 0324fbc29561
+  port: 443
+  server: a54ge.df6h451rh.xin
   skip-cert-verify: true
-  sni: vk.com
-  type: hysteria2
-  up: ''
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
 - alterId: 0
   cipher: auto
-  name: 🇺🇸US_80|5.2MB/s|66%
+  name: 🇺🇸US_90|16.9MB/s|76%|GM-US
   network: tcp
+  port: 1270
+  server: 38.91.100.16
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- cipher: rc4-md5
+  name: 🇺🇸US_91|4.2MB/s|0%|GM-QA
+  password: 14fFPrbezE3HDZzsMOr6
+  port: '8080'
+  server: 79.110.54.250
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  name: 🇺🇸US_92|5.5MB/s|9%|GM-US
+  network: ws
+  port: '443'
+  server: 185.18.250.2
+  servername: worker3.hiyere5918.workers.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2e87dd5b-ca5b-4d8b-9bf0-0ed9dfa43da2
+  ws-opts:
+    headers:
+      Host: worker3.hiyere5918.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/65.0.3325.181 Safari/537.36
+    path: /LF5LdoZelHLG07nl
+  xudp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: unsafe
+  name: 🇺🇸US_93|4.1MB/s|9%|GM-US
+  network: ws
+  port: '443'
+  server: 188.114.98.0
+  servername: wallweb7.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: bf20cf5a-30c1-4022-9bcb-ba798ad51531
+  ws-opts:
+    headers:
+      Host: wallweb7.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/55.0.2883.87 Safari/537.36
+    path: /
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦CA_17|3.0MB/s|62%|GM-US
+  network: raw
   port: 18000
-  server: 38.91.107.49
+  server: 134.195.196.211
   skip-cert-verify: false
   tls: false
   type: vmess
   udp: true
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   xudp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵JP_12|1.3MB/s|14%
-  password: 3eOFeNssde7PYYMv
-  port: '80'
-  server: 84.247.155.196
+- cipher: rc4-md5
+  name: 🇺🇸US_94|1.1MB/s|83%|GM-US
+  password: 14fFPrbezE3HDZzsMOr6
+  port: '8080'
+  server: 23.251.121.242
   type: ss
   udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_81|5.6MB/s|43%|GM-US
-  network: tcp
-  port: 1270
-  server: 162.251.62.31
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇺🇸US_95|3.2MB/s|9%|GM-US
+  network: ws
+  port: '2083'
+  server: 172.67.67.89
+  servername: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
   tls: true
-  type: vmess
+  type: vless
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/55.0.2883.87 Safari/537.36
+    path: /
   xudp: true
 - down: ''
   fingerprint: ''
-  name: 🇯🇵JP_13|2.6MB/s|100%
-  obfs: ''
-  obfs-password: ''
-  password: oracle_hy2_pass_2026
-  port: '8443'
-  server: 129.225.181.46
-  skip-cert-verify: true
-  sni: bing.com%2cjp
-  type: hysteria2
-  up: ''
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_82|5.3MB/s|50%|GM-US
-  network: tcp
-  port: 1270
-  server: 162.251.62.35
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- down: ''
-  fingerprint: ''
-  name: 🇭🇰HK_12|1.7MB/s|0%
+  name: 🇭🇰HK_12|1.6MB/s|0%
   obfs: ''
   obfs-password: ''
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: '443'
   server: 202.146.222.29
   skip-cert-verify: true
-  sni: https://t.me/wangcai2🇨🇳
+  sni: https%3a%2f%2ft.me%2fwangcai2%c3%b0%c2%9f%c2%87
   type: hysteria2
   up: ''
 - down: ''
@@ -168,45 +166,331 @@ proxies:
   port: '443'
   server: 202.146.222.29
   skip-cert-verify: true
-  sni: https%3a%2f%2ft.me%2fwangcai2%d1%80%d2%b9%d2%af%d1%91%d1%80%d2%b9%d2%af%d1%96
+  sni: https://t.me/wangcai2üá
   type: hysteria2
   up: ''
-- down: ''
-  fingerprint: ''
-  name: 🇸🇬SG_15|1.8MB/s|2%|GM-SG
-  obfs: ''
-  obfs-password: ''
-  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
+- client-fingerprint: firefox
+  name: 🇺🇸US_96|12.2MB/s|9%|GM-US
+  network: ws
   port: '443'
-  server: 13.212.215.138
-  skip-cert-verify: true
-  sni: vpn-sg-001.fastervpn.world
-  type: hysteria2
-  up: ''
+  server: 185.18.250.2
+  servername: worker3.cidayo573832.workers.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: e7678bcb-be0c-4275-aa1d-6298324a003e
+  ws-opts:
+    headers:
+      Host: worker3.cidayo573832.workers.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-G570M) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.80 Mobile Safari/537.36
+    path: /ZSwEHuFy9lC7zgDp
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇺🇸US_97|4.5MB/s|9%|GM-US
+  network: ws
+  port: '443'
+  server: 8.6.112.0
+  servername: worker3.jiyaho8345.workers.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2ef30a82-2f35-42a7-8908-da4b6124f293
+  ws-opts:
+    headers:
+      Host: worker3.jiyaho8345.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/60.0.3112.90 Safari/537.36
+    path: /
+  xudp: true
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: 🇺🇸US_98|5.5MB/s|9%|GM-US
+  network: ws
+  password: bpb-trojan
+  port: '443'
+  server: russia.com
+  skip-cert-verify: false
+  sni: kargar001.pages.dev
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; Moto G (5) Build/NPPS25.137-93-14)
+        AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    path: /tr?ed=2560
+- alpn:
+  - h3
+  congestion-controller: cubic
+  name: 🇺🇸US_99|3.1MB/s|9%
+  password: alvin9999.com
+  port: '33556'
+  server: 198.247.124.153
+  sni: quick2.634570.xyz
+  type: tuic
+  udp: true
+  udp-relay-mode: native
+  uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🇺🇸US_100|7.6MB/s|100%
+  network: raw
+  port: 18000
+  server: 67.220.95.3
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
 - down: ''
   fingerprint: ''
-  name: 🇭🇰HK_14|1.7MB/s|0%
+  name: 🇹🇼TW_7|2.0MB/s|0%|GM-TW
   obfs: ''
   obfs-password: ''
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: '443'
-  server: 202.146.222.29
+  server: vpn-tw-002.fastervpn.world
   skip-cert-verify: true
-  sni: https%253a%252f%252ft.me%252fwangcai2%25e2%2581%25bf%25c3%259f
+  sni: speedtest.tinkoff.ru
   type: hysteria2
   up: ''
+- client-fingerprint: chrome
+  name: 🇯🇵JP_13|1.3MB/s|9%|GM-JP
+  network: ws
+  port: '4798'
+  server: 107.191.53.86
+  servername: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: f4053878-7905-4a41-9efa-3c55b954e569
+  ws-opts:
+    headers:
+      Host: ruu2rx-oycdrnsrzc.9uokolpk04vmg2ecqb8oys7.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/41.0.2272.104 Safari/537.36
+    path: /@Marisa_kristifp=chrome
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  flow: xtls-rprx-vision
+  name: 🇺🇸US_101|16.8MB/s|55%
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: 4RaNuv9yehmcfpdzvRxCWWzEWERWzZSIHqcgg3l35Cw
+    short-id: e16bbf1a5bee2321
+  server: 5.34.178.120
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 23b848b7-93e5-4d96-b36d-ed704912e5b7
+  xudp: true
 - alterId: 0
   cipher: auto
-  name: 🇺🇸US_83|5.3MB/s|70%|GM-US
+  name: 🇺🇸US_102|24.3MB/s|76%|GM-US
   network: raw
   port: 1270
-  server: 38.91.106.159
+  server: 38.91.100.16
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_103|4.9MB/s|9%|GM-US
+  network: ws
+  port: '443'
+  server: 104.17.3.81
+  servername: nautica-cff.kloningstrife002.workers.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
+  ws-opts:
+    headers:
+      Host: nautica-cff.kloningstrife002.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/70.0.3538.102 Safari/537.36
+    path: /47.74.254.191-8900
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇸🇬SG_18|1.2MB/s|9%|GM-SG
+  network: ws
+  port: '627'
+  server: 142.91.101.39
+  servername: 3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: dbb4c46f-3dd1-4489-805c-84609cdd1c91
+  ws-opts:
+    headers:
+      Host: 3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/39.0.2171.95 Safari/537.36
+    path: /@Marisa_kristi
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_104|2.5MB/s|9%|GM-US
+  network: ws
+  port: '443'
+  server: 154.197.64.252
+  servername: worker3.harijo3330.workers.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 20b436fc-2c54-4248-b70d-14b8d6916d41
+  ws-opts:
+    headers:
+      Host: worker3.harijo3330.workers.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 4.4.2; SM-G7102 Build/KOT49H) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
+    path: /HGCmKaXbRNqpZqMv
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_105|3.1MB/s|9%|GM-US
+  network: ws
+  port: '2083'
+  server: 172.64.67.206
+  servername: io2.nnnr.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
+  ws-opts:
+    headers:
+      Host: io2.nnnr.me
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-G532G Build/MMB29T) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/63.0.3239.83 Mobile Safari/537.36
+    path: /trade/bt/student/proxyip=ProxyIP.SG.CMLiussss.net?ed=2560
+  xudp: true
+- down: ''
+  fingerprint: ''
+  name: 🇯🇵JP_14|2.6MB/s|0%
+  obfs: ''
+  obfs-password: ''
+  password: 9df5fd4683520f3ca1b87bf140efd3e3
+  port: '443'
+  server: 185.184.223.135
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria2
+  up: ''
+- client-fingerprint: chrome
+  name: 🇺🇸US_106|1.3MB/s|9%|GM-US
+  network: ws
+  port: '1916'
+  server: 172.105.241.119
+  servername: 3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3fd1868a-a3bb-4eab-a878-2c344bc86810
+  ws-opts:
+    headers:
+      Host: 3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/41.0.2272.101 Safari/537.36
+    path: /@Marisa_kristifp=chrome
+  xudp: true
+- down: ''
+  fingerprint: ''
+  name: 🇹🇼TW_8|1.8MB/s|0%|GM-TW
+  obfs: ''
+  obfs-password: ''
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: '443'
+  server: 160.187.100.109
+  skip-cert-verify: true
+  sni: vpn-tw-002.fastervpn.world
+  type: hysteria2
+  up: ''
+- alpn:
+  - http/1.1
+  client-fingerprint: unsafe
+  name: 🇺🇸US_107|2.6MB/s|9%|GM-US
+  network: ws
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  port: '443'
+  server: 188.114.98.0
+  skip-cert-verify: false
+  sni: jiangjc.pages.dev
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows; U; Windows NT 6.1; en-US) AppleWebKit/534.17
+        (KHTML, like Gecko) Chrome/10.0.649.0 Safari/534.17
+    path: /
+- down: ''
+  fingerprint: ''
+  name: 🇭🇰HK_14|1.3MB/s|3%
+  obfs: salamander
+  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
+  port: '5010'
+  server: 152.32.254.68
+  skip-cert-verify: true
+  sni: 127.0.0.1
+  type: hysteria2
+  up: ''
+- client-fingerprint: chrome
+  name: 🇺🇸US_108|1.1MB/s|9%|GM-US
+  network: ws
+  port: '2087'
+  server: 8.35.211.125
+  servername: mohammadhoseini4532.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: mohammadhoseini4532.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.102 Safari/537.36
+    path: /
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_109|5.4MB/s|9%|GM-US
+  network: ws
+  port: '443'
+  server: 172.66.47.56
+  servername: k9-85j.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3dc83518-4002-485e-a066-d3bbcaaa2b2e
+  ws-opts:
+    headers:
+      Host: k9-85j.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/53.0.2785.143 Safari/537.36
+    path: /
+  xudp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇸🇬SG_19|1.6MB/s|50%|GM-ID
+  network: raw
+  port: '52014'
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 149.88.106.72
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
 - down: ''
   fingerprint: ''
@@ -215,83 +499,56 @@ proxies:
   obfs-password: ''
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: '443'
-  server: 202.146.222.29
+  server: 202.146.222.89
   skip-cert-verify: true
-  sni: https://t.me/wangcai2≡ƒç
+  sni: https%3a%2f%2ft.me%2fclashv8
   type: hysteria2
   up: ''
 - cipher: aes-256-gcm
-  name: 🇺🇸US_84|5.3MB/s|73%|GM-IN
+  name: 🇺🇸US_110|46.5MB/s|84%|GM-US
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: '19999'
-  server: 84.20.27.183
+  server: 38.107.226.140
   type: ss
   udp: true
 - down: ''
   fingerprint: ''
-  name: 🇭🇰HK_16|1.8MB/s|0%
-  obfs: ''
-  obfs-password: ''
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: '443'
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https://t.me/wangcai2рҹү
-  type: hysteria2
-  up: ''
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_85|24.0MB/s|63%|GM-US
-  network: raw
-  port: 1270
-  server: 162.251.61.46
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  xudp: true
-- down: ''
-  fingerprint: ''
-  name: 🇰🇷KR_11|2.5MB/s|2%|GM-KR
+  name: 🇰🇷KR_5|1.7MB/s|2%|GM-KR
   obfs: ''
   obfs-password: ''
   password: 3d7634af8cb2c6cb4bac1c0efad8b43d
   port: '50160'
   server: 152.67.200.82
   skip-cert-verify: true
-  sni: css.rbxcdn.com
+  sni: speedtest.tinkoff.ru
   type: hysteria2
   up: ''
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇺🇸US_86|5.6MB/s|69%|GM-US
-  network: tcp
-  port: '52014'
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 38.128.66.32
-  servername: cloudflare.com
+- alpn:
+  - http/1.1
+  client-fingerprint: unsafe
+  encryption: none
+  name: 🇺🇸US_111|1.2MB/s|9%|GM-US
+  network: ws
+  port: '443'
+  server: 188.114.98.0
+  servername: user-svc-475c3f-gw.dev-team-4664ae.workers.dev
   tls: true
   type: vless
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: fcb837fd-eb72-4944-b09a-2342188a41f3
+  ws-opts:
+    headers:
+      Host: user-svc-475c3f-gw.dev-team-4664ae.workers.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 7.1; Mi A1 Build/N2G47H) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/58.0.3029.83 Mobile Safari/537.36
+    path: /1180286ff800fff7?ed=2560
   xudp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_87|5.4MB/s|76%|GM-US
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: '19999'
-  server: 38.91.107.57
-  type: ss
-  udp: true
 - alterId: 0
   cipher: auto
-  name: 🇺🇸US_88|6.0MB/s|83%|GM-US
-  network: raw
+  name: 🇺🇸US_112|6.6MB/s|74%|GM-US
+  network: tcp
   port: 1270
-  server: 23.150.152.65
+  server: 38.64.138.187
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -299,226 +556,229 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- down: ''
-  fingerprint: ''
-  name: 🇭🇰HK_17|1.7MB/s|0%
-  obfs: ''
-  obfs-password: ''
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+- cipher: aes-128-gcm
+  name: 🇺🇸US_113|5.0MB/s|25%|GM-US
+  password: shadowsocks
   port: '443'
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https%3a%2f%2ft.me%2fwangcai2%c3%b0%5cx9f%5cx87%c2%a8%c3%b0%5cx9f%5cx87%c2%b3
-  type: hysteria2
-  up: ''
+  server: 173.244.56.9
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_114|5.3MB/s|9%|GM-US
+  network: ws
+  port: '443'
+  server: 45.135.235.255
+  servername: worker3.mepepek404.workers.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: d9ce74bb-c0da-4865-80d3-32fedb7e2829
+  ws-opts:
+    headers:
+      Host: worker3.mepepek404.workers.dev
+      User-Agent: Mozilla/5.0 (X11; U; Linux x86_64; en-US) AppleWebKit/533.2 (KHTML,
+        like Gecko) Chrome/5.0.342.1 Safari/533.2
+    path: /NxEvrDKOG7eWhZ20
+  xudp: true
+- client-fingerprint: chrome
+  name: 🇺🇸US_115|1.9MB/s|9%|GM-US
+  network: ws
+  port: '2053'
+  server: 8.39.125.207
+  servername: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-G610M Build/NRD90M) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+    path: /
+  xudp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇺🇸US_116|2.6MB/s|39%
+  network: tcp
+  port: '443'
+  reality-opts:
+    public-key: 1_CSS7nA3U8kSSv58ByLZ00QiWviEabgHdH6KpjwBTs
+    short-id: b53f8b8c
+  server: 23.238.110.6
+  servername: apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 052ff513-0ecd-42cd-b724-190fb42c67b4
 - alpn:
-  - h3
-  auth_str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸US_89|1.4MB/s|1%|GM-US
-  obfs: ''
-  port: '20022'
-  protocol: ''
-  server: 137.175.82.42
-  skip-cert-verify: true
-  sni: ''
-  type: hysteria
-  up: '20'
-- cipher: aes-256-gcm
-  name: 🇯🇵JP_14|2.5MB/s|0%|GM-JP
-  password: '123456'
-  port: '5555'
-  server: 47.74.27.11
-  type: ss
-  udp: true
-- down: ''
-  fingerprint: ''
-  name: 🇹🇼TW_4|2.2MB/s|0%|GM-TW
-  obfs: ''
-  obfs-password: ''
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇺🇸US_117|5.4MB/s|9%
+  network: ws
   port: '443'
-  server: 103.115.109.49
-  skip-cert-verify: true
-  sni: https%253a%252f%252ft.me%252fwangcai2
-  type: hysteria2
-  up: ''
-- cipher: aes-256-gcm
-  name: 🇯🇵JP_15|2.5MB/s|0%|GM-JP
-  password: '123456'
-  port: '5555'
-  server: 8.216.9.142
-  type: ss
+  server: super-union-c1de.tyjdt4yy.workers.dev
+  servername: super-union-c1de.tyjdt4yy.workers.dev
+  tls: true
+  type: vless
   udp: true
+  uuid: 2b985fc4-7112-4165-af5f-a94ccaabe5f7
+  ws-opts:
+    headers:
+      Host: super-union-c1de.tyjdt4yy.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/65.0.3325.181 Safari/537.36
+    path: /?ed=2048
+  xudp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇯🇵JP_15|1.5MB/s|0%|GM-JP
+  network: raw
+  port: '443'
+  reality-opts:
+    public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
+    short-id: 9b395e284c122848
+  server: 116.206.93.33
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
+  xudp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_90|17.6MB/s|40%|GM-US
+  name: 🇺🇸US_118|6.3MB/s|82%|GM-US
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: '19999'
-  server: 38.121.43.82
+  server: 38.22.17.144
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_91|5.6MB/s|64%|GM-US
+  name: 🇺🇸US_119|2.7MB/s|60%|GM-US
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: '19999'
+  server: 38.121.43.165
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_120|6.2MB/s|64%|GM-US
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: '19999'
   server: 162.251.62.63
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_92|6.4MB/s|90%|GM-US
+  name: 🇺🇸US_121|16.0MB/s|70%|GM-US
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: '19999'
-  server: 172.111.36.222
+  server: 38.121.43.37
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_93|16.2MB/s|100%|GM-US
+  name: 🇺🇸US_122|6.1MB/s|78%|GM-US
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: '19999'
-  server: 38.121.43.139
+  server: 38.114.121.2
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_94|1.2MB/s|0%|GM-US
+  name: 🇺🇸US_123|6.5MB/s|44%|GM-US
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: '19999'
-  server: 167.88.61.6
+  server: 172.111.36.67
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_95|6.4MB/s|78%|GM-US
+  name: 🇺🇸US_124|6.8MB/s|52%|GM-US
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: '19999'
-  server: 38.68.134.139
+  server: 68.67.199.234
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_96|2.4MB/s|85%|GM-US
+  name: 🇺🇸US_125|1.7MB/s|90%|GM-US
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: '19999'
-  server: 38.114.121.31
+  server: 167.88.61.61
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇸🇬SG_16|1.3MB/s|0%|GM-ID
+  name: 🇺🇸US_126|2.4MB/s|0%|GM-GB
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: '19999'
-  server: 158.173.142.209
+  server: 176.126.194.27
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_97|1.9MB/s|71%|GM-US
+  name: 🇺🇸US_127|1.7MB/s|67%|GM-US
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.91.107.244
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_98|5.2MB/s|58%|GM-US
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.91.100.216
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_99|6.5MB/s|67%|GM-US
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.154.136.86
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_100|17.4MB/s|50%|GM-US
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.121.43.119
+  port: '19999'
+  server: 169.197.142.38
   type: ss
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇨🇦CA_19|6.2MB/s|40%|GM-US
-  port: 11371
-  server: 178.93.212.159
+  name: 🇺🇸US_128|12.3MB/s|72%|GM-US
+  port: 1270
+  server: 169.197.141.189
   servername: xmfhlpy.com
-  skip-cert-verify: false
+  skip-cert-verify: true
   sni: xmfhlpy.com
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸US_129|4.8MB/s|50%|GM-US
+  port: 1270
+  server: 185.242.5.234
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  sni: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦CA_18|2.8MB/s|47%|GM-US
+  network: tcp
+  port: 18000
+  server: 23.162.200.198
+  sni: guanwang.awsno.com
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - cipher: aes-256-gcm
-  name: 🇺🇸US_101|6.4MB/s|100%|GM-US
+  name: 🇯🇵JP_16|1.8MB/s|0%
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 23.154.136.130
+  server: 136.176.200.9
   type: ss
   udp: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇺🇸US_102|4.0MB/s|72%|GM-US
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 172.111.38.3
-  servername: cloudflare.com
-  sni: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: 🇯🇵JP_16|4.5MB/s|100%
-  password: oracle_hy2_pass_2026
-  port: 8443
-  server: 129.225.181.46
-  skip-cert-verify: true
-  sni: off,jp,jp
-  type: hysteria2
-- name: 🇯🇵JP_17|4.6MB/s|100%
-  password: oracle_hy2_pass_2026
-  port: 8443
-  server: 129.225.181.46
-  skip-cert-verify: true
-  sni: 129.225.181.46,jp
-  type: hysteria2
-- name: 🇭🇰HK_18|1.7MB/s|0%
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+- name: 🇯🇵JP_17|1.6MB/s|43%|GM-JP
+  password: UX82473651
   port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https%253a%252f%252ft.me%252fwangcai2%25c3%25b0%25c2%25a8%25c3%25b0%25c2%25b3
-  type: hysteria2
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰HK_19|1.6MB/s|100%|GM-IN
-  network: tcp
-  port: 11371
-  server: 151.247.44.15
-  servername: xmfhlpy.com
+  server: logical-kodiak.otter826.click
   skip-cert-verify: false
-  tls: true
-  type: vmess
+  sni: ''
+  type: trojan
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇺🇸US_130|2.5MB/s|100%|GM-US
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.128.66.47
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
-  name: 🇸🇬SG_17|1.7MB/s|63%|GM-QA
-  network: tcp
-  port: 11371
-  server: 178.83.114.96
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬SG_18|1.6MB/s|63%|GM-QA
+  name: 🇸🇬SG_20|1.9MB/s|63%|GM-QA
   network: tcp
   port: 1270
-  server: 178.83.114.35
+  server: 178.83.114.89
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -526,163 +786,19 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🇰🇷KR_12|1.2MB/s|40%|GM-KR
+  name: 🇺🇸US_131|3.0MB/s|93%|GM-US
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 141.164.34.105
+  server: 172.111.36.217
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_103|5.9MB/s|100%|GM-US
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 176.116.34.18
-  type: ss
-  udp: true
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇺🇸US_104|4.9MB/s|GM-US
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 45.43.192.16
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: 🇰🇷KR_13|1.8MB/s|40%|GM-KR
-  network: tcp
-  port: 11371
-  server: 141.164.54.56
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬SG_19|1.3MB/s|63%|GM-QA
-  network: raw
-  port: 1270
-  server: 178.83.114.107
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇺🇸US_105|5.0MB/s|2%|GM-US
-  password: d5GvsVFuKl5uxVOEvXxgerOWX5onj0IZM3RI2i4l/hc=
-  port: 50356
-  server: 129.146.73.150
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_106|2.8MB/s|50%|GM-US
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 142.202.48.39
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇺🇸US_107|6.3MB/s|72%|GM-US
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 173.232.186.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇺🇸US_108|20.3MB/s|86%|GM-US
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 207.210.125.16
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_109|11.7MB/s|52%|GM-US
-  network: tcp
-  port: 11371
-  server: 45.43.206.150
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_110|4.4MB/s|100%|GM-US
+  name: 🇺🇸US_132|4.9MB/s|100%|GM-US
   network: tcp
   port: 1270
   server: 45.43.206.35
   servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_111|4.5MB/s|25%|GM-US
-  network: tcp
-  port: 1270
-  server: 176.116.32.17
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 🇺🇸US_112|5.0MB/s|100%|GM-US
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.86.50.18
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_113|4.9MB/s|67%|GM-US
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 162.251.61.109
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇺🇸US_114|5.8MB/s|75%|GM-US
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 62.169.132.209
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_115|20.5MB/s|86%|GM-US
-  network: tcp
-  port: 1270
-  server: 167.88.62.125
-  servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
@@ -690,10 +806,10 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇨🇦CA_20|5.8MB/s|60%|GM-US
-  network: tcp
+  name: 🇭🇰HK_16|1.6MB/s|63%|GM-GB
+  network: raw
   port: 11371
-  server: 178.93.212.51
+  server: 151.247.44.6
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -701,238 +817,255 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🇯🇵JP_18|2.4MB/s|63%|GM-JP
+  name: 🇺🇸US_133|5.6MB/s|0%|GM-US
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 162.251.60.125
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_134|2.6MB/s|0%|GM-US
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 199.189.85.67
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_135|12.8MB/s|84%|GM-US
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.91.101.238
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_136|2.8MB/s|0%|GM-US
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 69.30.251.27
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸US_137|5.6MB/s|32%|GM-US
+  network: raw
+  port: 443
+  server: 149.248.20.98
+  type: vmess
+  udp: true
+  uuid: a18814d7-0789-4716-812a-8fba3e829ce1
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸US_138|4.8MB/s|63%|GM-US
+  network: tcp
+  port: 1270
+  server: 31.59.70.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦CA_19|18.4MB/s|40%|GM-US
+  network: tcp
+  port: 11371
+  server: 178.93.212.159
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇯🇵JP_18|2.3MB/s|63%|GM-JP
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 163.8.44.18
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_116|3.0MB/s|67%|GM-US
+  name: 🇺🇸US_139|17.0MB/s|20%|GM-US
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.22.17.157
+  server: 68.67.199.81
+  type: ss
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇺🇸US_140|16.7MB/s|79%|GM-US
+  network: raw
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 207.210.125.25
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬SG_21|1.6MB/s|0%|GM-NP
+  network: tcp
+  port: 1270
+  server: 147.136.86.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦CA_20|6.5MB/s|67%|GM-US
+  network: tcp
+  port: 1270
+  server: 178.93.212.152
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦CA_21|6.6MB/s|44%|GM-US
+  network: tcp
+  port: 1270
+  server: 178.93.212.125
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸US_141|5.3MB/s|0%|GM-MX
+  network: tcp
+  port: 11371
+  server: 178.83.96.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇭🇰HK_17|1.7MB/s|0%
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25c3%25bc%25c3%25a1
+  type: hysteria2
+- cipher: aes-256-gcm
+  name: 🇺🇸US_142|18.2MB/s|52%|GM-US
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 68.67.199.135
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇺🇸US_117|3.8MB/s|71%|GM-US
+  name: 🇺🇸US_143|55.0MB/s|0%|GM-US
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.110.1.151
+  server: 172.111.38.69
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇬🇧GB_3|1.7MB/s|50%|GM-GB
+  name: 🇺🇸US_144|5.8MB/s|33%|GM-US
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.91.106.139
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇬🇧GB_4|4.4MB/s|50%|GM-GB
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 87.82.61.27
   type: ss
   udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇸🇬SG_20|1.7MB/s|63%|GM-QA
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 178.83.114.115
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇺🇸US_118|2.9MB/s|67%
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 149.40.57.135
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - alterId: 0
   cipher: auto
-  name: 🇨🇦CA_21|20.2MB/s|63%|GM-US
-  network: raw
+  name: 🇺🇸US_145|4.8MB/s|0%|GM-US
+  network: tcp
+  port: 1270
+  server: 50.3.39.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸US_146|5.4MB/s|63%|GM-US
+  network: tcp
+  port: 1270
+  server: 38.121.43.235
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵JP_19|1.3MB/s|100%|GM-IN
   port: 11371
-  server: 178.93.212.24
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_119|5.9MB/s|52%|GM-US
-  network: tcp
-  port: 1270
-  server: 68.67.199.89
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇯🇵JP_19|3.1MB/s|100%
-  password: oracle_hy2_pass_2026
-  port: 8443
-  server: 129.225.181.46
-  skip-cert-verify: true
-  sni: 'off'
-  type: hysteria2
-- cipher: aes-256-gcm
-  name: 🇺🇸US_120|5.1MB/s|50%|GM-US
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.64.138.224
-  type: ss
-  udp: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇺🇸US_121|5.3MB/s|100%
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 109.104.152.88
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_122|7.0MB/s|86%|GM-US
-  network: tcp
-  port: 1270
-  server: 167.88.62.125
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_123|6.6MB/s|52%|GM-US
-  network: tcp
-  port: 11371
-  server: 68.67.199.33
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_124|15.4MB/s|20%|GM-US
-  network: tcp
-  port: 11371
-  server: 68.67.199.78
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_125|15.3MB/s|52%|GM-US
-  network: tcp
-  port: 1270
-  server: 68.67.199.134
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_126|4.8MB/s|100%|GM-US
-  network: tcp
-  port: 11371
-  server: 68.67.199.15
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇭🇰HK_20|1.7MB/s|0%
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https%25253a%25252f%25252ft.me%25252fwangcai2%2525ef%2525a3%2525bf%2525c3%2525bc%2525c3%2525a1%2525ef%2525a3%2525bf%2525c3%2525bc%2525c3%2525a1
-  type: hysteria2
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_127|15.1MB/s|0%|GM-US
-  network: tcp
-  port: 1270
-  server: 172.111.36.205
+  server: 82.47.148.33
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_128|5.2MB/s|66%|GM-US
-  port: 1270
-  server: 169.197.141.95
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - client-fingerprint: chrome
-  encryption: none
-  name: 🇱🇻LV_2|2.1MB/s|0%|GM-US
-  network: tcp
-  port: '443'
-  reality-opts:
-    public-key: 7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw
-    short-id: 0b33dbeefa773325
-  server: 82.24.145.46
-  servername: e842det.lv1.hopnode.icu
+  name: 🇺🇸US_147|3.1MB/s|9%|GM-US
+  network: ws
+  port: '2083'
+  server: 162.159.158.225
+  servername: jghj-4yv.pages.dev
   tls: true
   type: vless
   udp: true
-  uuid: c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  ws-opts:
+    headers:
+      Host: jghj-4yv.pages.dev
+      User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_3) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/41.0.2272.89 Safari/537.36
+    path: /season/game/proxyip=ProxyIP.US.CMLiussss.netfp=chrome
   xudp: true
 - alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  name: 🇺🇸US_129|2.9MB/s|57%|GM-US
-  network: tcp
-  port: '18000'
-  server: 84.17.41.2
-  servername: down-cdn.dingtalk.com
-  skip-cert-verify: false
-  tls: false
-  type: vmess
+  - http/1.1
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇺🇸US_148|3.0MB/s|9%|GM-US
+  network: ws
+  port: '443'
+  server: 188.114.96.9
+  servername: IdB8ONMVbntuYT5t7t6cEJfw8vLrb.paGEs.DeV
+  tls: true
+  type: vless
   udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  uuid: 2e305ebe-f6e6-4689-b32f-cd04ab5ff541
+  ws-opts:
+    headers:
+      Host: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-J710F Build/NRD90M) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
+    path: /vl/9yvcoLdzdOXLUYfH7r5gwJhu1CHrj
   xudp: true
 - alterId: '0'
   cipher: auto
-  name: 🇬🇧GB_4|2.6MB/s|50%|GM-GB
-  network: tcp
+  name: 🇺🇸US_149|6.3MB/s|52%|GM-US
+  network: raw
   port: '11371'
-  server: 87.82.61.24
+  server: 68.67.199.132
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -940,102 +1073,70 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- alpn:
-  - ''
-  alterId: '0'
+- alterId: 0
   cipher: auto
-  name: 🇨🇦CA_22|4.3MB/s|62%|GM-US
+  name: 🇺🇸US_150|2.6MB/s|100%
+  network: tcp
+  port: '48111'
+  server: 129.146.143.80
+  servername: 129.146.143.80
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: d4603cc2-e0ee-4651-83f5-1db5b7168177
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 🇨🇦CA_22|6.8MB/s|62%|GM-US
   network: tcp
   port: '18000'
   server: 134.195.196.211
-  servername: 134.195.196.211
+  servername: avgobeat.org
   skip-cert-verify: false
   tls: false
   type: vmess
   udp: true
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   xudp: true
-- alpn:
-  - ''
-  alterId: '0'
+- alterId: 0
   cipher: auto
-  name: 🇰🇷KR_14|1.8MB/s|2%|GM-KR
-  network: ws
-  port: '23620'
-  server: 161.118.136.62
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
-  ws-opts:
-    headers: {}
-    path: /
-  xudp: true
-- alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  name: 🇺🇸US_130|2.5MB/s|57%
+  name: 🇺🇸US_151|15.7MB/s|62%|GM-US
   network: tcp
-  port: 18000
-  server: 84.17.41.2
-  servername: none
+  port: '18000'
+  server: 38.110.1.246
+  servername: guanwang.awsno.com
   skip-cert-verify: false
   tls: false
   type: vmess
   udp: true
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   xudp: true
-- client-fingerprint: chrome
-  name: 🇯🇵JP_20|2.5MB/s|43%|GM-JP
-  password: UX82473651
-  port: 443
-  server: logical-kodiak.otter826.click
-  servername: logical-kodiak.otter826.click
-  skip-cert-verify: false
-  sni: logical-kodiak.otter826.click
-  tls: true
-  type: trojan
-  udp: true
 - alterId: 0
   cipher: auto
-  name: 🇰🇷KR_15|2.3MB/s|32%|GM-KR
+  name: 🇺🇸US_152|3.2MB/s|57%|GM-US
+  network: tcp
+  port: '18000'
+  server: 84.17.41.2
+  servername: us032021.ssgreen.org
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸US_154|5.2MB/s|52%|GM-US
   port: 11371
-  server: 158.247.233.85
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇨🇦CA_24|6.0MB/s|44%|GM-US
-  port: 1270
-  server: 178.93.212.125
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸US_133|6.8MB/s|52%|GM-US
-  port: 11371
-  server: 173.232.182.123
+  server: 173.232.182.168
   servername: xmfhlpy.com
   tls: true
   type: vmess
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
-  name: 🇨🇦CA_25|6.4MB/s|50%|GM-US
+  name: 🇨🇦CA_23|6.5MB/s|50%|GM-US
   port: 11371
   server: 178.93.212.78
   servername: xmfhlpy.com
@@ -1046,13 +1147,69 @@ proxies:
   x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
-  name: 🇨🇦CA_26|14.4MB/s|60%|GM-US
-  port: 11371
-  server: 178.93.212.51
+  name: 🇨🇦CA_24|19.7MB/s|44%|GM-US
+  port: 1270
+  server: 178.93.212.125
   servername: xmfhlpy.com
   tls: true
   type: vmess
+  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  x-toolall-mihomo: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇺🇸US_156|4.7MB/s|9%|GM-US
+  network: ws
+  port: '443'
+  server: 172.64.149.65
+  servername: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  ws-opts:
+    headers:
+      Host: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/70.0.3538.102 Safari/537.36
+    path: /
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇺🇸US_157|1.6MB/s|9%|GM-US
+  network: ws
+  port: '443'
+  server: 162.159.152.4
+  servername: aio.eth0.dpdns.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8d42d29a-ed53-4684-a9ff-6b33826149de
+  ws-opts:
+    headers:
+      Host: aio.eth0.dpdns.org
+      User-Agent: Mozilla/5.0 (X11; U; Linux i586; en-US) AppleWebKit/533.2 (KHTML,
+        like Gecko) Chrome/5.0.342.1 Safari/533.2
+    path: /aioproxybot/94.23.144.99-2053
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇺🇸US_158|5.1MB/s|9%|GM-US
+  network: ws
+  port: '443'
+  server: 172.64.147.154
+  servername: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
+  ws-opts:
+    headers:
+      Host: powered-by-surena.configfarsi695fcfe8a2e58.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/51.0.2704.103 Safari/537.36
+    path: /
+  xudp: true
 proxy-groups:
 - name: 节点选择
   type: select
@@ -1067,406 +1224,419 @@ proxy-groups:
   - 🇰🇷 韩国-自动优选
   - 🤖 Gemini-专属专线
   - DIRECT
-  - 🇺🇸US_74|22.6MB/s|9%|GM-US
-  - 🇺🇸US_75|2.5MB/s|0%|GM-GB
-  - 🇺🇸US_76|5.6MB/s|52%|GM-US
-  - 🇺🇸US_77|5.6MB/s|91%|GM-US
-  - 🇺🇸US_78|6.6MB/s|80%|GM-US
-  - 🇺🇸US_79|5.3MB/s|70%|GM-US
-  - 🇸🇬SG_14|2.5MB/s|0%
-  - 🇰🇷KR_10|1.3MB/s|2%
-  - 🇹🇼TW_3|2.3MB/s|0%|GM-TW
-  - 🇺🇸US_80|5.2MB/s|66%
-  - 🇯🇵JP_12|1.3MB/s|14%
-  - 🇺🇸US_81|5.6MB/s|43%|GM-US
-  - 🇯🇵JP_13|2.6MB/s|100%
-  - 🇺🇸US_82|5.3MB/s|50%|GM-US
-  - 🇭🇰HK_12|1.7MB/s|0%
+  - 🇬🇧GB_3|3.8MB/s|50%|GM-PK
+  - 🇭🇰HK_11|1.3MB/s|63%|GM-GB
+  - 🇸🇬SG_16|1.3MB/s|50%
+  - 🇺🇸US_88|4.4MB/s|0%|GM-GB
+  - 🇺🇸US_89|4.6MB/s|33%|GM-US
+  - 🇸🇬SG_17|2.4MB/s|0%
+  - 🇹🇼TW_6|1.7MB/s|0%|GM-TW
+  - 🇺🇸US_90|16.9MB/s|76%|GM-US
+  - 🇺🇸US_91|4.2MB/s|0%|GM-QA
+  - 🇺🇸US_92|5.5MB/s|9%|GM-US
+  - 🇺🇸US_93|4.1MB/s|9%|GM-US
+  - 🇨🇦CA_17|3.0MB/s|62%|GM-US
+  - 🇺🇸US_94|1.1MB/s|83%|GM-US
+  - 🇺🇸US_95|3.2MB/s|9%|GM-US
+  - 🇭🇰HK_12|1.6MB/s|0%
   - 🇭🇰HK_13|1.7MB/s|0%
-  - 🇸🇬SG_15|1.8MB/s|2%|GM-SG
-  - 🇭🇰HK_14|1.7MB/s|0%
-  - 🇺🇸US_83|5.3MB/s|70%|GM-US
+  - 🇺🇸US_96|12.2MB/s|9%|GM-US
+  - 🇺🇸US_97|4.5MB/s|9%|GM-US
+  - 🇺🇸US_98|5.5MB/s|9%|GM-US
+  - 🇺🇸US_99|3.1MB/s|9%
+  - 🇺🇸US_100|7.6MB/s|100%
+  - 🇹🇼TW_7|2.0MB/s|0%|GM-TW
+  - 🇯🇵JP_13|1.3MB/s|9%|GM-JP
+  - 🇺🇸US_101|16.8MB/s|55%
+  - 🇺🇸US_102|24.3MB/s|76%|GM-US
+  - 🇺🇸US_103|4.9MB/s|9%|GM-US
+  - 🇸🇬SG_18|1.2MB/s|9%|GM-SG
+  - 🇺🇸US_104|2.5MB/s|9%|GM-US
+  - 🇺🇸US_105|3.1MB/s|9%|GM-US
+  - 🇯🇵JP_14|2.6MB/s|0%
+  - 🇺🇸US_106|1.3MB/s|9%|GM-US
+  - 🇹🇼TW_8|1.8MB/s|0%|GM-TW
+  - 🇺🇸US_107|2.6MB/s|9%|GM-US
+  - 🇭🇰HK_14|1.3MB/s|3%
+  - 🇺🇸US_108|1.1MB/s|9%|GM-US
+  - 🇺🇸US_109|5.4MB/s|9%|GM-US
+  - 🇸🇬SG_19|1.6MB/s|50%|GM-ID
   - 🇭🇰HK_15|1.8MB/s|0%
-  - 🇺🇸US_84|5.3MB/s|73%|GM-IN
-  - 🇭🇰HK_16|1.8MB/s|0%
-  - 🇺🇸US_85|24.0MB/s|63%|GM-US
-  - 🇰🇷KR_11|2.5MB/s|2%|GM-KR
-  - 🇺🇸US_86|5.6MB/s|69%|GM-US
-  - 🇺🇸US_87|5.4MB/s|76%|GM-US
-  - 🇺🇸US_88|6.0MB/s|83%|GM-US
+  - 🇺🇸US_110|46.5MB/s|84%|GM-US
+  - 🇰🇷KR_5|1.7MB/s|2%|GM-KR
+  - 🇺🇸US_111|1.2MB/s|9%|GM-US
+  - 🇺🇸US_112|6.6MB/s|74%|GM-US
+  - 🇺🇸US_113|5.0MB/s|25%|GM-US
+  - 🇺🇸US_114|5.3MB/s|9%|GM-US
+  - 🇺🇸US_115|1.9MB/s|9%|GM-US
+  - 🇺🇸US_116|2.6MB/s|39%
+  - 🇺🇸US_117|5.4MB/s|9%
+  - 🇯🇵JP_15|1.5MB/s|0%|GM-JP
+  - 🇺🇸US_118|6.3MB/s|82%|GM-US
+  - 🇺🇸US_119|2.7MB/s|60%|GM-US
+  - 🇺🇸US_120|6.2MB/s|64%|GM-US
+  - 🇺🇸US_121|16.0MB/s|70%|GM-US
+  - 🇺🇸US_122|6.1MB/s|78%|GM-US
+  - 🇺🇸US_123|6.5MB/s|44%|GM-US
+  - 🇺🇸US_124|6.8MB/s|52%|GM-US
+  - 🇺🇸US_125|1.7MB/s|90%|GM-US
+  - 🇺🇸US_126|2.4MB/s|0%|GM-GB
+  - 🇺🇸US_127|1.7MB/s|67%|GM-US
+  - 🇺🇸US_128|12.3MB/s|72%|GM-US
+  - 🇺🇸US_129|4.8MB/s|50%|GM-US
+  - 🇨🇦CA_18|2.8MB/s|47%|GM-US
+  - 🇯🇵JP_16|1.8MB/s|0%
+  - 🇯🇵JP_17|1.6MB/s|43%|GM-JP
+  - 🇺🇸US_130|2.5MB/s|100%|GM-US
+  - 🇸🇬SG_20|1.9MB/s|63%|GM-QA
+  - 🇺🇸US_131|3.0MB/s|93%|GM-US
+  - 🇺🇸US_132|4.9MB/s|100%|GM-US
+  - 🇭🇰HK_16|1.6MB/s|63%|GM-GB
+  - 🇺🇸US_133|5.6MB/s|0%|GM-US
+  - 🇺🇸US_134|2.6MB/s|0%|GM-US
+  - 🇺🇸US_135|12.8MB/s|84%|GM-US
+  - 🇺🇸US_136|2.8MB/s|0%|GM-US
+  - 🇺🇸US_137|5.6MB/s|32%|GM-US
+  - 🇺🇸US_138|4.8MB/s|63%|GM-US
+  - 🇨🇦CA_19|18.4MB/s|40%|GM-US
+  - 🇯🇵JP_18|2.3MB/s|63%|GM-JP
+  - 🇺🇸US_139|17.0MB/s|20%|GM-US
+  - 🇺🇸US_140|16.7MB/s|79%|GM-US
+  - 🇸🇬SG_21|1.6MB/s|0%|GM-NP
+  - 🇨🇦CA_20|6.5MB/s|67%|GM-US
+  - 🇨🇦CA_21|6.6MB/s|44%|GM-US
+  - 🇺🇸US_141|5.3MB/s|0%|GM-MX
   - 🇭🇰HK_17|1.7MB/s|0%
-  - 🇺🇸US_89|1.4MB/s|1%|GM-US
-  - 🇯🇵JP_14|2.5MB/s|0%|GM-JP
-  - 🇹🇼TW_4|2.2MB/s|0%|GM-TW
-  - 🇯🇵JP_15|2.5MB/s|0%|GM-JP
-  - 🇺🇸US_90|17.6MB/s|40%|GM-US
-  - 🇺🇸US_91|5.6MB/s|64%|GM-US
-  - 🇺🇸US_92|6.4MB/s|90%|GM-US
-  - 🇺🇸US_93|16.2MB/s|100%|GM-US
-  - 🇺🇸US_94|1.2MB/s|0%|GM-US
-  - 🇺🇸US_95|6.4MB/s|78%|GM-US
-  - 🇺🇸US_96|2.4MB/s|85%|GM-US
-  - 🇸🇬SG_16|1.3MB/s|0%|GM-ID
-  - 🇺🇸US_97|1.9MB/s|71%|GM-US
-  - 🇺🇸US_98|5.2MB/s|58%|GM-US
-  - 🇺🇸US_99|6.5MB/s|67%|GM-US
-  - 🇺🇸US_100|17.4MB/s|50%|GM-US
-  - 🇨🇦CA_19|6.2MB/s|40%|GM-US
-  - 🇺🇸US_101|6.4MB/s|100%|GM-US
-  - 🇺🇸US_102|4.0MB/s|72%|GM-US
-  - 🇯🇵JP_16|4.5MB/s|100%
-  - 🇯🇵JP_17|4.6MB/s|100%
-  - 🇭🇰HK_18|1.7MB/s|0%
-  - 🇭🇰HK_19|1.6MB/s|100%|GM-IN
-  - 🇸🇬SG_17|1.7MB/s|63%|GM-QA
-  - 🇸🇬SG_18|1.6MB/s|63%|GM-QA
-  - 🇰🇷KR_12|1.2MB/s|40%|GM-KR
-  - 🇺🇸US_103|5.9MB/s|100%|GM-US
-  - 🇺🇸US_104|4.9MB/s|GM-US
-  - 🇰🇷KR_13|1.8MB/s|40%|GM-KR
-  - 🇸🇬SG_19|1.3MB/s|63%|GM-QA
-  - 🇺🇸US_105|5.0MB/s|2%|GM-US
-  - 🇺🇸US_106|2.8MB/s|50%|GM-US
-  - 🇺🇸US_107|6.3MB/s|72%|GM-US
-  - 🇺🇸US_108|20.3MB/s|86%|GM-US
-  - 🇺🇸US_109|11.7MB/s|52%|GM-US
-  - 🇺🇸US_110|4.4MB/s|100%|GM-US
-  - 🇺🇸US_111|4.5MB/s|25%|GM-US
-  - 🇺🇸US_112|5.0MB/s|100%|GM-US
-  - 🇺🇸US_113|4.9MB/s|67%|GM-US
-  - 🇺🇸US_114|5.8MB/s|75%|GM-US
-  - 🇺🇸US_115|20.5MB/s|86%|GM-US
-  - 🇨🇦CA_20|5.8MB/s|60%|GM-US
-  - 🇯🇵JP_18|2.4MB/s|63%|GM-JP
-  - 🇺🇸US_116|3.0MB/s|67%|GM-US
-  - 🇺🇸US_117|3.8MB/s|71%|GM-US
-  - 🇬🇧GB_3|1.7MB/s|50%|GM-GB
-  - 🇸🇬SG_20|1.7MB/s|63%|GM-QA
-  - 🇺🇸US_118|2.9MB/s|67%
-  - 🇨🇦CA_21|20.2MB/s|63%|GM-US
-  - 🇺🇸US_119|5.9MB/s|52%|GM-US
-  - 🇯🇵JP_19|3.1MB/s|100%
-  - 🇺🇸US_120|5.1MB/s|50%|GM-US
-  - 🇺🇸US_121|5.3MB/s|100%
-  - 🇺🇸US_122|7.0MB/s|86%|GM-US
-  - 🇺🇸US_123|6.6MB/s|52%|GM-US
-  - 🇺🇸US_124|15.4MB/s|20%|GM-US
-  - 🇺🇸US_125|15.3MB/s|52%|GM-US
-  - 🇺🇸US_126|4.8MB/s|100%|GM-US
-  - 🇭🇰HK_20|1.7MB/s|0%
-  - 🇺🇸US_127|15.1MB/s|0%|GM-US
-  - 🇺🇸US_128|5.2MB/s|66%|GM-US
-  - 🇱🇻LV_2|2.1MB/s|0%|GM-US
-  - 🇺🇸US_129|2.9MB/s|57%|GM-US
-  - 🇬🇧GB_4|2.6MB/s|50%|GM-GB
-  - 🇨🇦CA_22|4.3MB/s|62%|GM-US
-  - 🇰🇷KR_14|1.8MB/s|2%|GM-KR
-  - 🇺🇸US_130|2.5MB/s|57%
-  - 🇯🇵JP_20|2.5MB/s|43%|GM-JP
-  - 🇰🇷KR_15|2.3MB/s|32%|GM-KR
-  - 🇨🇦CA_24|6.0MB/s|44%|GM-US
-  - 🇺🇸US_133|6.8MB/s|52%|GM-US
-  - 🇨🇦CA_25|6.4MB/s|50%|GM-US
-  - 🇨🇦CA_26|14.4MB/s|60%|GM-US
+  - 🇺🇸US_142|18.2MB/s|52%|GM-US
+  - 🇺🇸US_143|55.0MB/s|0%|GM-US
+  - 🇺🇸US_144|5.8MB/s|33%|GM-US
+  - 🇬🇧GB_4|4.4MB/s|50%|GM-GB
+  - 🇺🇸US_145|4.8MB/s|0%|GM-US
+  - 🇺🇸US_146|5.4MB/s|63%|GM-US
+  - 🇯🇵JP_19|1.3MB/s|100%|GM-IN
+  - 🇺🇸US_147|3.1MB/s|9%|GM-US
+  - 🇺🇸US_148|3.0MB/s|9%|GM-US
+  - 🇺🇸US_149|6.3MB/s|52%|GM-US
+  - 🇺🇸US_150|2.6MB/s|100%
+  - 🇨🇦CA_22|6.8MB/s|62%|GM-US
+  - 🇺🇸US_151|15.7MB/s|62%|GM-US
+  - 🇺🇸US_152|3.2MB/s|57%|GM-US
+  - 🇺🇸US_154|5.2MB/s|52%|GM-US
+  - 🇨🇦CA_23|6.5MB/s|50%|GM-US
+  - 🇨🇦CA_24|19.7MB/s|44%|GM-US
+  - 🇺🇸US_156|4.7MB/s|9%|GM-US
+  - 🇺🇸US_157|1.6MB/s|9%|GM-US
+  - 🇺🇸US_158|5.1MB/s|9%|GM-US
 - name: 🚀 全球自动优选
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 60
   tolerance: 50
   proxies:
-  - 🇺🇸US_74|22.6MB/s|9%|GM-US
-  - 🇺🇸US_75|2.5MB/s|0%|GM-GB
-  - 🇺🇸US_76|5.6MB/s|52%|GM-US
-  - 🇺🇸US_77|5.6MB/s|91%|GM-US
-  - 🇺🇸US_78|6.6MB/s|80%|GM-US
-  - 🇺🇸US_79|5.3MB/s|70%|GM-US
-  - 🇸🇬SG_14|2.5MB/s|0%
-  - 🇰🇷KR_10|1.3MB/s|2%
-  - 🇹🇼TW_3|2.3MB/s|0%|GM-TW
-  - 🇺🇸US_80|5.2MB/s|66%
-  - 🇯🇵JP_12|1.3MB/s|14%
-  - 🇺🇸US_81|5.6MB/s|43%|GM-US
-  - 🇯🇵JP_13|2.6MB/s|100%
-  - 🇺🇸US_82|5.3MB/s|50%|GM-US
-  - 🇭🇰HK_12|1.7MB/s|0%
+  - 🇬🇧GB_3|3.8MB/s|50%|GM-PK
+  - 🇭🇰HK_11|1.3MB/s|63%|GM-GB
+  - 🇸🇬SG_16|1.3MB/s|50%
+  - 🇺🇸US_88|4.4MB/s|0%|GM-GB
+  - 🇺🇸US_89|4.6MB/s|33%|GM-US
+  - 🇸🇬SG_17|2.4MB/s|0%
+  - 🇹🇼TW_6|1.7MB/s|0%|GM-TW
+  - 🇺🇸US_90|16.9MB/s|76%|GM-US
+  - 🇺🇸US_91|4.2MB/s|0%|GM-QA
+  - 🇺🇸US_92|5.5MB/s|9%|GM-US
+  - 🇺🇸US_93|4.1MB/s|9%|GM-US
+  - 🇨🇦CA_17|3.0MB/s|62%|GM-US
+  - 🇺🇸US_94|1.1MB/s|83%|GM-US
+  - 🇺🇸US_95|3.2MB/s|9%|GM-US
+  - 🇭🇰HK_12|1.6MB/s|0%
   - 🇭🇰HK_13|1.7MB/s|0%
-  - 🇸🇬SG_15|1.8MB/s|2%|GM-SG
-  - 🇭🇰HK_14|1.7MB/s|0%
-  - 🇺🇸US_83|5.3MB/s|70%|GM-US
+  - 🇺🇸US_96|12.2MB/s|9%|GM-US
+  - 🇺🇸US_97|4.5MB/s|9%|GM-US
+  - 🇺🇸US_98|5.5MB/s|9%|GM-US
+  - 🇺🇸US_99|3.1MB/s|9%
+  - 🇺🇸US_100|7.6MB/s|100%
+  - 🇹🇼TW_7|2.0MB/s|0%|GM-TW
+  - 🇯🇵JP_13|1.3MB/s|9%|GM-JP
+  - 🇺🇸US_101|16.8MB/s|55%
+  - 🇺🇸US_102|24.3MB/s|76%|GM-US
+  - 🇺🇸US_103|4.9MB/s|9%|GM-US
+  - 🇸🇬SG_18|1.2MB/s|9%|GM-SG
+  - 🇺🇸US_104|2.5MB/s|9%|GM-US
+  - 🇺🇸US_105|3.1MB/s|9%|GM-US
+  - 🇯🇵JP_14|2.6MB/s|0%
+  - 🇺🇸US_106|1.3MB/s|9%|GM-US
+  - 🇹🇼TW_8|1.8MB/s|0%|GM-TW
+  - 🇺🇸US_107|2.6MB/s|9%|GM-US
+  - 🇭🇰HK_14|1.3MB/s|3%
+  - 🇺🇸US_108|1.1MB/s|9%|GM-US
+  - 🇺🇸US_109|5.4MB/s|9%|GM-US
+  - 🇸🇬SG_19|1.6MB/s|50%|GM-ID
   - 🇭🇰HK_15|1.8MB/s|0%
-  - 🇺🇸US_84|5.3MB/s|73%|GM-IN
-  - 🇭🇰HK_16|1.8MB/s|0%
-  - 🇺🇸US_85|24.0MB/s|63%|GM-US
-  - 🇰🇷KR_11|2.5MB/s|2%|GM-KR
-  - 🇺🇸US_86|5.6MB/s|69%|GM-US
-  - 🇺🇸US_87|5.4MB/s|76%|GM-US
-  - 🇺🇸US_88|6.0MB/s|83%|GM-US
+  - 🇺🇸US_110|46.5MB/s|84%|GM-US
+  - 🇰🇷KR_5|1.7MB/s|2%|GM-KR
+  - 🇺🇸US_111|1.2MB/s|9%|GM-US
+  - 🇺🇸US_112|6.6MB/s|74%|GM-US
+  - 🇺🇸US_113|5.0MB/s|25%|GM-US
+  - 🇺🇸US_114|5.3MB/s|9%|GM-US
+  - 🇺🇸US_115|1.9MB/s|9%|GM-US
+  - 🇺🇸US_116|2.6MB/s|39%
+  - 🇺🇸US_117|5.4MB/s|9%
+  - 🇯🇵JP_15|1.5MB/s|0%|GM-JP
+  - 🇺🇸US_118|6.3MB/s|82%|GM-US
+  - 🇺🇸US_119|2.7MB/s|60%|GM-US
+  - 🇺🇸US_120|6.2MB/s|64%|GM-US
+  - 🇺🇸US_121|16.0MB/s|70%|GM-US
+  - 🇺🇸US_122|6.1MB/s|78%|GM-US
+  - 🇺🇸US_123|6.5MB/s|44%|GM-US
+  - 🇺🇸US_124|6.8MB/s|52%|GM-US
+  - 🇺🇸US_125|1.7MB/s|90%|GM-US
+  - 🇺🇸US_126|2.4MB/s|0%|GM-GB
+  - 🇺🇸US_127|1.7MB/s|67%|GM-US
+  - 🇺🇸US_128|12.3MB/s|72%|GM-US
+  - 🇺🇸US_129|4.8MB/s|50%|GM-US
+  - 🇨🇦CA_18|2.8MB/s|47%|GM-US
+  - 🇯🇵JP_16|1.8MB/s|0%
+  - 🇯🇵JP_17|1.6MB/s|43%|GM-JP
+  - 🇺🇸US_130|2.5MB/s|100%|GM-US
+  - 🇸🇬SG_20|1.9MB/s|63%|GM-QA
+  - 🇺🇸US_131|3.0MB/s|93%|GM-US
+  - 🇺🇸US_132|4.9MB/s|100%|GM-US
+  - 🇭🇰HK_16|1.6MB/s|63%|GM-GB
+  - 🇺🇸US_133|5.6MB/s|0%|GM-US
+  - 🇺🇸US_134|2.6MB/s|0%|GM-US
+  - 🇺🇸US_135|12.8MB/s|84%|GM-US
+  - 🇺🇸US_136|2.8MB/s|0%|GM-US
+  - 🇺🇸US_137|5.6MB/s|32%|GM-US
+  - 🇺🇸US_138|4.8MB/s|63%|GM-US
+  - 🇨🇦CA_19|18.4MB/s|40%|GM-US
+  - 🇯🇵JP_18|2.3MB/s|63%|GM-JP
+  - 🇺🇸US_139|17.0MB/s|20%|GM-US
+  - 🇺🇸US_140|16.7MB/s|79%|GM-US
+  - 🇸🇬SG_21|1.6MB/s|0%|GM-NP
+  - 🇨🇦CA_20|6.5MB/s|67%|GM-US
+  - 🇨🇦CA_21|6.6MB/s|44%|GM-US
+  - 🇺🇸US_141|5.3MB/s|0%|GM-MX
   - 🇭🇰HK_17|1.7MB/s|0%
-  - 🇺🇸US_89|1.4MB/s|1%|GM-US
-  - 🇯🇵JP_14|2.5MB/s|0%|GM-JP
-  - 🇹🇼TW_4|2.2MB/s|0%|GM-TW
-  - 🇯🇵JP_15|2.5MB/s|0%|GM-JP
-  - 🇺🇸US_90|17.6MB/s|40%|GM-US
-  - 🇺🇸US_91|5.6MB/s|64%|GM-US
-  - 🇺🇸US_92|6.4MB/s|90%|GM-US
-  - 🇺🇸US_93|16.2MB/s|100%|GM-US
-  - 🇺🇸US_94|1.2MB/s|0%|GM-US
-  - 🇺🇸US_95|6.4MB/s|78%|GM-US
-  - 🇺🇸US_96|2.4MB/s|85%|GM-US
-  - 🇸🇬SG_16|1.3MB/s|0%|GM-ID
-  - 🇺🇸US_97|1.9MB/s|71%|GM-US
-  - 🇺🇸US_98|5.2MB/s|58%|GM-US
-  - 🇺🇸US_99|6.5MB/s|67%|GM-US
-  - 🇺🇸US_100|17.4MB/s|50%|GM-US
-  - 🇨🇦CA_19|6.2MB/s|40%|GM-US
-  - 🇺🇸US_101|6.4MB/s|100%|GM-US
-  - 🇺🇸US_102|4.0MB/s|72%|GM-US
-  - 🇯🇵JP_16|4.5MB/s|100%
-  - 🇯🇵JP_17|4.6MB/s|100%
-  - 🇭🇰HK_18|1.7MB/s|0%
-  - 🇭🇰HK_19|1.6MB/s|100%|GM-IN
-  - 🇸🇬SG_17|1.7MB/s|63%|GM-QA
-  - 🇸🇬SG_18|1.6MB/s|63%|GM-QA
-  - 🇰🇷KR_12|1.2MB/s|40%|GM-KR
-  - 🇺🇸US_103|5.9MB/s|100%|GM-US
-  - 🇺🇸US_104|4.9MB/s|GM-US
-  - 🇰🇷KR_13|1.8MB/s|40%|GM-KR
-  - 🇸🇬SG_19|1.3MB/s|63%|GM-QA
-  - 🇺🇸US_105|5.0MB/s|2%|GM-US
-  - 🇺🇸US_106|2.8MB/s|50%|GM-US
-  - 🇺🇸US_107|6.3MB/s|72%|GM-US
-  - 🇺🇸US_108|20.3MB/s|86%|GM-US
-  - 🇺🇸US_109|11.7MB/s|52%|GM-US
-  - 🇺🇸US_110|4.4MB/s|100%|GM-US
-  - 🇺🇸US_111|4.5MB/s|25%|GM-US
-  - 🇺🇸US_112|5.0MB/s|100%|GM-US
-  - 🇺🇸US_113|4.9MB/s|67%|GM-US
-  - 🇺🇸US_114|5.8MB/s|75%|GM-US
-  - 🇺🇸US_115|20.5MB/s|86%|GM-US
-  - 🇨🇦CA_20|5.8MB/s|60%|GM-US
-  - 🇯🇵JP_18|2.4MB/s|63%|GM-JP
-  - 🇺🇸US_116|3.0MB/s|67%|GM-US
-  - 🇺🇸US_117|3.8MB/s|71%|GM-US
-  - 🇬🇧GB_3|1.7MB/s|50%|GM-GB
-  - 🇸🇬SG_20|1.7MB/s|63%|GM-QA
-  - 🇺🇸US_118|2.9MB/s|67%
-  - 🇨🇦CA_21|20.2MB/s|63%|GM-US
-  - 🇺🇸US_119|5.9MB/s|52%|GM-US
-  - 🇯🇵JP_19|3.1MB/s|100%
-  - 🇺🇸US_120|5.1MB/s|50%|GM-US
-  - 🇺🇸US_121|5.3MB/s|100%
-  - 🇺🇸US_122|7.0MB/s|86%|GM-US
-  - 🇺🇸US_123|6.6MB/s|52%|GM-US
-  - 🇺🇸US_124|15.4MB/s|20%|GM-US
-  - 🇺🇸US_125|15.3MB/s|52%|GM-US
-  - 🇺🇸US_126|4.8MB/s|100%|GM-US
-  - 🇭🇰HK_20|1.7MB/s|0%
-  - 🇺🇸US_127|15.1MB/s|0%|GM-US
-  - 🇺🇸US_128|5.2MB/s|66%|GM-US
-  - 🇱🇻LV_2|2.1MB/s|0%|GM-US
-  - 🇺🇸US_129|2.9MB/s|57%|GM-US
-  - 🇬🇧GB_4|2.6MB/s|50%|GM-GB
-  - 🇨🇦CA_22|4.3MB/s|62%|GM-US
-  - 🇰🇷KR_14|1.8MB/s|2%|GM-KR
-  - 🇺🇸US_130|2.5MB/s|57%
-  - 🇯🇵JP_20|2.5MB/s|43%|GM-JP
-  - 🇰🇷KR_15|2.3MB/s|32%|GM-KR
-  - 🇨🇦CA_24|6.0MB/s|44%|GM-US
-  - 🇺🇸US_133|6.8MB/s|52%|GM-US
-  - 🇨🇦CA_25|6.4MB/s|50%|GM-US
-  - 🇨🇦CA_26|14.4MB/s|60%|GM-US
+  - 🇺🇸US_142|18.2MB/s|52%|GM-US
+  - 🇺🇸US_143|55.0MB/s|0%|GM-US
+  - 🇺🇸US_144|5.8MB/s|33%|GM-US
+  - 🇬🇧GB_4|4.4MB/s|50%|GM-GB
+  - 🇺🇸US_145|4.8MB/s|0%|GM-US
+  - 🇺🇸US_146|5.4MB/s|63%|GM-US
+  - 🇯🇵JP_19|1.3MB/s|100%|GM-IN
+  - 🇺🇸US_147|3.1MB/s|9%|GM-US
+  - 🇺🇸US_148|3.0MB/s|9%|GM-US
+  - 🇺🇸US_149|6.3MB/s|52%|GM-US
+  - 🇺🇸US_150|2.6MB/s|100%
+  - 🇨🇦CA_22|6.8MB/s|62%|GM-US
+  - 🇺🇸US_151|15.7MB/s|62%|GM-US
+  - 🇺🇸US_152|3.2MB/s|57%|GM-US
+  - 🇺🇸US_154|5.2MB/s|52%|GM-US
+  - 🇨🇦CA_23|6.5MB/s|50%|GM-US
+  - 🇨🇦CA_24|19.7MB/s|44%|GM-US
+  - 🇺🇸US_156|4.7MB/s|9%|GM-US
+  - 🇺🇸US_157|1.6MB/s|9%|GM-US
+  - 🇺🇸US_158|5.1MB/s|9%|GM-US
 - name: 🇺🇸 美国-自动优选
   type: fallback
   url: https://www.gstatic.com/generate_204
   interval: 60
   proxies:
-  - 🇺🇸US_75|2.5MB/s|0%|GM-GB
-  - 🇺🇸US_76|5.6MB/s|52%|GM-US
-  - 🇺🇸US_77|5.6MB/s|91%|GM-US
-  - 🇺🇸US_78|6.6MB/s|80%|GM-US
-  - 🇺🇸US_79|5.3MB/s|70%|GM-US
-  - 🇺🇸US_80|5.2MB/s|66%
-  - 🇺🇸US_81|5.6MB/s|43%|GM-US
-  - 🇺🇸US_82|5.3MB/s|50%|GM-US
-  - 🇺🇸US_83|5.3MB/s|70%|GM-US
-  - 🇺🇸US_84|5.3MB/s|73%|GM-IN
-  - 🇺🇸US_85|24.0MB/s|63%|GM-US
-  - 🇺🇸US_87|5.4MB/s|76%|GM-US
-  - 🇺🇸US_88|6.0MB/s|83%|GM-US
-  - 🇺🇸US_89|1.4MB/s|1%|GM-US
-  - 🇺🇸US_90|17.6MB/s|40%|GM-US
-  - 🇺🇸US_91|5.6MB/s|64%|GM-US
-  - 🇺🇸US_92|6.4MB/s|90%|GM-US
-  - 🇺🇸US_93|16.2MB/s|100%|GM-US
-  - 🇺🇸US_94|1.2MB/s|0%|GM-US
-  - 🇺🇸US_95|6.4MB/s|78%|GM-US
-  - 🇺🇸US_96|2.4MB/s|85%|GM-US
-  - 🇺🇸US_97|1.9MB/s|71%|GM-US
-  - 🇺🇸US_98|5.2MB/s|58%|GM-US
-  - 🇺🇸US_99|6.5MB/s|67%|GM-US
-  - 🇺🇸US_100|17.4MB/s|50%|GM-US
-  - 🇺🇸US_101|6.4MB/s|100%|GM-US
-  - 🇺🇸US_103|5.9MB/s|100%|GM-US
-  - 🇺🇸US_105|5.0MB/s|2%|GM-US
-  - 🇺🇸US_106|2.8MB/s|50%|GM-US
-  - 🇺🇸US_109|11.7MB/s|52%|GM-US
-  - 🇺🇸US_110|4.4MB/s|100%|GM-US
-  - 🇺🇸US_111|4.5MB/s|25%|GM-US
-  - 🇺🇸US_112|5.0MB/s|100%|GM-US
-  - 🇺🇸US_113|4.9MB/s|67%|GM-US
-  - 🇺🇸US_114|5.8MB/s|75%|GM-US
-  - 🇺🇸US_115|20.5MB/s|86%|GM-US
-  - 🇺🇸US_116|3.0MB/s|67%|GM-US
-  - 🇺🇸US_117|3.8MB/s|71%|GM-US
-  - 🇺🇸US_119|5.9MB/s|52%|GM-US
-  - 🇺🇸US_120|5.1MB/s|50%|GM-US
-  - 🇺🇸US_122|7.0MB/s|86%|GM-US
-  - 🇺🇸US_123|6.6MB/s|52%|GM-US
-  - 🇺🇸US_124|15.4MB/s|20%|GM-US
-  - 🇺🇸US_125|15.3MB/s|52%|GM-US
-  - 🇺🇸US_126|4.8MB/s|100%|GM-US
-  - 🇺🇸US_127|15.1MB/s|0%|GM-US
-  - 🇺🇸US_128|5.2MB/s|66%|GM-US
-  - 🇺🇸US_129|2.9MB/s|57%|GM-US
-  - 🇺🇸US_130|2.5MB/s|57%
-  - 🇺🇸US_133|6.8MB/s|52%|GM-US
-  - 🇺🇸US_74|22.6MB/s|9%|GM-US
-  - 🇺🇸US_86|5.6MB/s|69%|GM-US
-  - 🇺🇸US_102|4.0MB/s|72%|GM-US
-  - 🇺🇸US_104|4.9MB/s|GM-US
-  - 🇺🇸US_107|6.3MB/s|72%|GM-US
-  - 🇺🇸US_108|20.3MB/s|86%|GM-US
-  - 🇺🇸US_118|2.9MB/s|67%
-  - 🇺🇸US_121|5.3MB/s|100%
+  - 🇺🇸US_88|4.4MB/s|0%|GM-GB
+  - 🇺🇸US_89|4.6MB/s|33%|GM-US
+  - 🇺🇸US_90|16.9MB/s|76%|GM-US
+  - 🇺🇸US_91|4.2MB/s|0%|GM-QA
+  - 🇺🇸US_94|1.1MB/s|83%|GM-US
+  - 🇺🇸US_99|3.1MB/s|9%
+  - 🇺🇸US_100|7.6MB/s|100%
+  - 🇺🇸US_102|24.3MB/s|76%|GM-US
+  - 🇺🇸US_110|46.5MB/s|84%|GM-US
+  - 🇺🇸US_112|6.6MB/s|74%|GM-US
+  - 🇺🇸US_113|5.0MB/s|25%|GM-US
+  - 🇺🇸US_116|2.6MB/s|39%
+  - 🇺🇸US_118|6.3MB/s|82%|GM-US
+  - 🇺🇸US_119|2.7MB/s|60%|GM-US
+  - 🇺🇸US_120|6.2MB/s|64%|GM-US
+  - 🇺🇸US_121|16.0MB/s|70%|GM-US
+  - 🇺🇸US_122|6.1MB/s|78%|GM-US
+  - 🇺🇸US_123|6.5MB/s|44%|GM-US
+  - 🇺🇸US_124|6.8MB/s|52%|GM-US
+  - 🇺🇸US_125|1.7MB/s|90%|GM-US
+  - 🇺🇸US_126|2.4MB/s|0%|GM-GB
+  - 🇺🇸US_127|1.7MB/s|67%|GM-US
+  - 🇺🇸US_128|12.3MB/s|72%|GM-US
+  - 🇺🇸US_129|4.8MB/s|50%|GM-US
+  - 🇺🇸US_130|2.5MB/s|100%|GM-US
+  - 🇺🇸US_131|3.0MB/s|93%|GM-US
+  - 🇺🇸US_132|4.9MB/s|100%|GM-US
+  - 🇺🇸US_133|5.6MB/s|0%|GM-US
+  - 🇺🇸US_134|2.6MB/s|0%|GM-US
+  - 🇺🇸US_135|12.8MB/s|84%|GM-US
+  - 🇺🇸US_136|2.8MB/s|0%|GM-US
+  - 🇺🇸US_137|5.6MB/s|32%|GM-US
+  - 🇺🇸US_138|4.8MB/s|63%|GM-US
+  - 🇺🇸US_139|17.0MB/s|20%|GM-US
+  - 🇺🇸US_141|5.3MB/s|0%|GM-MX
+  - 🇺🇸US_142|18.2MB/s|52%|GM-US
+  - 🇺🇸US_143|55.0MB/s|0%|GM-US
+  - 🇺🇸US_144|5.8MB/s|33%|GM-US
+  - 🇺🇸US_145|4.8MB/s|0%|GM-US
+  - 🇺🇸US_146|5.4MB/s|63%|GM-US
+  - 🇺🇸US_149|6.3MB/s|52%|GM-US
+  - 🇺🇸US_150|2.6MB/s|100%
+  - 🇺🇸US_151|15.7MB/s|62%|GM-US
+  - 🇺🇸US_152|3.2MB/s|57%|GM-US
+  - 🇺🇸US_154|5.2MB/s|52%|GM-US
+  - 🇺🇸US_92|5.5MB/s|9%|GM-US
+  - 🇺🇸US_93|4.1MB/s|9%|GM-US
+  - 🇺🇸US_95|3.2MB/s|9%|GM-US
+  - 🇺🇸US_96|12.2MB/s|9%|GM-US
+  - 🇺🇸US_97|4.5MB/s|9%|GM-US
+  - 🇺🇸US_98|5.5MB/s|9%|GM-US
+  - 🇺🇸US_101|16.8MB/s|55%
+  - 🇺🇸US_103|4.9MB/s|9%|GM-US
+  - 🇺🇸US_104|2.5MB/s|9%|GM-US
+  - 🇺🇸US_105|3.1MB/s|9%|GM-US
+  - 🇺🇸US_106|1.3MB/s|9%|GM-US
+  - 🇺🇸US_107|2.6MB/s|9%|GM-US
+  - 🇺🇸US_108|1.1MB/s|9%|GM-US
+  - 🇺🇸US_109|5.4MB/s|9%|GM-US
+  - 🇺🇸US_111|1.2MB/s|9%|GM-US
+  - 🇺🇸US_114|5.3MB/s|9%|GM-US
+  - 🇺🇸US_115|1.9MB/s|9%|GM-US
+  - 🇺🇸US_117|5.4MB/s|9%
+  - 🇺🇸US_140|16.7MB/s|79%|GM-US
+  - 🇺🇸US_147|3.1MB/s|9%|GM-US
+  - 🇺🇸US_148|3.0MB/s|9%|GM-US
+  - 🇺🇸US_156|4.7MB/s|9%|GM-US
+  - 🇺🇸US_157|1.6MB/s|9%|GM-US
+  - 🇺🇸US_158|5.1MB/s|9%|GM-US
 - name: 🇸🇬 新加坡-自动优选
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 60
   proxies:
-  - 🇸🇬SG_14|2.5MB/s|0%
-  - 🇸🇬SG_15|1.8MB/s|2%|GM-SG
-  - 🇸🇬SG_16|1.3MB/s|0%|GM-ID
-  - 🇸🇬SG_17|1.7MB/s|63%|GM-QA
-  - 🇸🇬SG_18|1.6MB/s|63%|GM-QA
-  - 🇸🇬SG_19|1.3MB/s|63%|GM-QA
+  - 🇸🇬SG_16|1.3MB/s|50%
+  - 🇸🇬SG_17|2.4MB/s|0%
+  - 🇸🇬SG_20|1.9MB/s|63%|GM-QA
+  - 🇸🇬SG_21|1.6MB/s|0%|GM-NP
   tolerance: 50
 - name: 🇯🇵 日本-自动优选
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 60
   proxies:
-  - 🇯🇵JP_12|1.3MB/s|14%
-  - 🇯🇵JP_13|2.6MB/s|100%
-  - 🇯🇵JP_14|2.5MB/s|0%|GM-JP
-  - 🇯🇵JP_15|2.5MB/s|0%|GM-JP
-  - 🇯🇵JP_16|4.5MB/s|100%
-  - 🇯🇵JP_17|4.6MB/s|100%
-  - 🇯🇵JP_18|2.4MB/s|63%|GM-JP
-  - 🇯🇵JP_19|3.1MB/s|100%
-  - 🇯🇵JP_20|2.5MB/s|43%|GM-JP
+  - 🇯🇵JP_14|2.6MB/s|0%
+  - 🇯🇵JP_15|1.5MB/s|0%|GM-JP
+  - 🇯🇵JP_16|1.8MB/s|0%
+  - 🇯🇵JP_17|1.6MB/s|43%|GM-JP
+  - 🇯🇵JP_18|2.3MB/s|63%|GM-JP
+  - 🇯🇵JP_19|1.3MB/s|100%|GM-IN
   tolerance: 50
 - name: 🇭🇰 香港-自动优选
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 60
   proxies:
-  - 🇭🇰HK_12|1.7MB/s|0%
+  - 🇭🇰HK_11|1.3MB/s|63%|GM-GB
+  - 🇭🇰HK_12|1.6MB/s|0%
   - 🇭🇰HK_13|1.7MB/s|0%
-  - 🇭🇰HK_14|1.7MB/s|0%
+  - 🇭🇰HK_14|1.3MB/s|3%
   - 🇭🇰HK_15|1.8MB/s|0%
-  - 🇭🇰HK_16|1.8MB/s|0%
+  - 🇭🇰HK_16|1.6MB/s|63%|GM-GB
   - 🇭🇰HK_17|1.7MB/s|0%
-  - 🇭🇰HK_18|1.7MB/s|0%
-  - 🇭🇰HK_19|1.6MB/s|100%|GM-IN
-  - 🇭🇰HK_20|1.7MB/s|0%
   tolerance: 50
 - name: 🇹🇼 台湾-自动优选
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 60
   proxies:
-  - 🇹🇼TW_3|2.3MB/s|0%|GM-TW
-  - 🇹🇼TW_4|2.2MB/s|0%|GM-TW
+  - 🇹🇼TW_6|1.7MB/s|0%|GM-TW
+  - 🇹🇼TW_7|2.0MB/s|0%|GM-TW
+  - 🇹🇼TW_8|1.8MB/s|0%|GM-TW
   tolerance: 50
 - name: 🇬🇧 英国-自动优选
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 60
   proxies:
-  - 🇬🇧GB_3|1.7MB/s|50%|GM-GB
-  - 🇬🇧GB_4|2.6MB/s|50%|GM-GB
+  - 🇬🇧GB_3|3.8MB/s|50%|GM-PK
+  - 🇬🇧GB_4|4.4MB/s|50%|GM-GB
   tolerance: 50
 - name: 🇰🇷 韩国-自动优选
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 60
   proxies:
-  - 🇰🇷KR_10|1.3MB/s|2%
-  - 🇰🇷KR_11|2.5MB/s|2%|GM-KR
-  - 🇰🇷KR_12|1.2MB/s|40%|GM-KR
-  - 🇰🇷KR_13|1.8MB/s|40%|GM-KR
-  - 🇰🇷KR_14|1.8MB/s|2%|GM-KR
-  - 🇰🇷KR_15|2.3MB/s|32%|GM-KR
+  - 🇰🇷KR_5|1.7MB/s|2%|GM-KR
   tolerance: 50
 - name: 🤖 Gemini-专属专线
   type: fallback
   url: https://www.gstatic.com/generate_204
   interval: 60
   proxies:
-  - 🇺🇸US_75|2.5MB/s|0%|GM-GB
-  - 🇺🇸US_76|5.6MB/s|52%|GM-US
-  - 🇺🇸US_77|5.6MB/s|91%|GM-US
-  - 🇺🇸US_78|6.6MB/s|80%|GM-US
-  - 🇺🇸US_79|5.3MB/s|70%|GM-US
-  - 🇺🇸US_81|5.6MB/s|43%|GM-US
-  - 🇺🇸US_82|5.3MB/s|50%|GM-US
-  - 🇺🇸US_83|5.3MB/s|70%|GM-US
-  - 🇺🇸US_84|5.3MB/s|73%|GM-IN
-  - 🇺🇸US_85|24.0MB/s|63%|GM-US
-  - 🇺🇸US_87|5.4MB/s|76%|GM-US
-  - 🇺🇸US_88|6.0MB/s|83%|GM-US
-  - 🇺🇸US_89|1.4MB/s|1%|GM-US
-  - 🇺🇸US_90|17.6MB/s|40%|GM-US
-  - 🇺🇸US_91|5.6MB/s|64%|GM-US
-  - 🇺🇸US_92|6.4MB/s|90%|GM-US
-  - 🇺🇸US_93|16.2MB/s|100%|GM-US
-  - 🇺🇸US_94|1.2MB/s|0%|GM-US
-  - 🇺🇸US_95|6.4MB/s|78%|GM-US
-  - 🇺🇸US_96|2.4MB/s|85%|GM-US
-  - 🇺🇸US_97|1.9MB/s|71%|GM-US
-  - 🇺🇸US_98|5.2MB/s|58%|GM-US
-  - 🇺🇸US_99|6.5MB/s|67%|GM-US
-  - 🇺🇸US_100|17.4MB/s|50%|GM-US
-  - 🇺🇸US_101|6.4MB/s|100%|GM-US
-  - 🇺🇸US_103|5.9MB/s|100%|GM-US
-  - 🇺🇸US_105|5.0MB/s|2%|GM-US
-  - 🇺🇸US_106|2.8MB/s|50%|GM-US
-  - 🇺🇸US_109|11.7MB/s|52%|GM-US
-  - 🇺🇸US_110|4.4MB/s|100%|GM-US
-  - 🇺🇸US_111|4.5MB/s|25%|GM-US
-  - 🇺🇸US_112|5.0MB/s|100%|GM-US
-  - 🇺🇸US_113|4.9MB/s|67%|GM-US
-  - 🇺🇸US_114|5.8MB/s|75%|GM-US
-  - 🇺🇸US_115|20.5MB/s|86%|GM-US
-  - 🇺🇸US_116|3.0MB/s|67%|GM-US
-  - 🇺🇸US_117|3.8MB/s|71%|GM-US
-  - 🇺🇸US_119|5.9MB/s|52%|GM-US
-  - 🇺🇸US_120|5.1MB/s|50%|GM-US
-  - 🇺🇸US_122|7.0MB/s|86%|GM-US
-  - 🇺🇸US_123|6.6MB/s|52%|GM-US
-  - 🇺🇸US_124|15.4MB/s|20%|GM-US
-  - 🇺🇸US_125|15.3MB/s|52%|GM-US
-  - 🇺🇸US_126|4.8MB/s|100%|GM-US
-  - 🇺🇸US_127|15.1MB/s|0%|GM-US
-  - 🇺🇸US_128|5.2MB/s|66%|GM-US
-  - 🇺🇸US_129|2.9MB/s|57%|GM-US
-  - 🇺🇸US_133|6.8MB/s|52%|GM-US
-  - 🇺🇸US_74|22.6MB/s|9%|GM-US
-  - 🇺🇸US_86|5.6MB/s|69%|GM-US
-  - 🇺🇸US_102|4.0MB/s|72%|GM-US
-  - 🇺🇸US_104|4.9MB/s|GM-US
-  - 🇺🇸US_107|6.3MB/s|72%|GM-US
-  - 🇺🇸US_108|20.3MB/s|86%|GM-US
+  - 🇺🇸US_88|4.4MB/s|0%|GM-GB
+  - 🇺🇸US_89|4.6MB/s|33%|GM-US
+  - 🇺🇸US_90|16.9MB/s|76%|GM-US
+  - 🇺🇸US_91|4.2MB/s|0%|GM-QA
+  - 🇺🇸US_94|1.1MB/s|83%|GM-US
+  - 🇺🇸US_102|24.3MB/s|76%|GM-US
+  - 🇺🇸US_110|46.5MB/s|84%|GM-US
+  - 🇺🇸US_112|6.6MB/s|74%|GM-US
+  - 🇺🇸US_113|5.0MB/s|25%|GM-US
+  - 🇺🇸US_118|6.3MB/s|82%|GM-US
+  - 🇺🇸US_119|2.7MB/s|60%|GM-US
+  - 🇺🇸US_120|6.2MB/s|64%|GM-US
+  - 🇺🇸US_121|16.0MB/s|70%|GM-US
+  - 🇺🇸US_122|6.1MB/s|78%|GM-US
+  - 🇺🇸US_123|6.5MB/s|44%|GM-US
+  - 🇺🇸US_124|6.8MB/s|52%|GM-US
+  - 🇺🇸US_125|1.7MB/s|90%|GM-US
+  - 🇺🇸US_126|2.4MB/s|0%|GM-GB
+  - 🇺🇸US_127|1.7MB/s|67%|GM-US
+  - 🇺🇸US_128|12.3MB/s|72%|GM-US
+  - 🇺🇸US_129|4.8MB/s|50%|GM-US
+  - 🇺🇸US_130|2.5MB/s|100%|GM-US
+  - 🇺🇸US_131|3.0MB/s|93%|GM-US
+  - 🇺🇸US_132|4.9MB/s|100%|GM-US
+  - 🇺🇸US_133|5.6MB/s|0%|GM-US
+  - 🇺🇸US_134|2.6MB/s|0%|GM-US
+  - 🇺🇸US_135|12.8MB/s|84%|GM-US
+  - 🇺🇸US_136|2.8MB/s|0%|GM-US
+  - 🇺🇸US_137|5.6MB/s|32%|GM-US
+  - 🇺🇸US_138|4.8MB/s|63%|GM-US
+  - 🇺🇸US_139|17.0MB/s|20%|GM-US
+  - 🇺🇸US_141|5.3MB/s|0%|GM-MX
+  - 🇺🇸US_142|18.2MB/s|52%|GM-US
+  - 🇺🇸US_143|55.0MB/s|0%|GM-US
+  - 🇺🇸US_144|5.8MB/s|33%|GM-US
+  - 🇺🇸US_145|4.8MB/s|0%|GM-US
+  - 🇺🇸US_146|5.4MB/s|63%|GM-US
+  - 🇺🇸US_149|6.3MB/s|52%|GM-US
+  - 🇺🇸US_151|15.7MB/s|62%|GM-US
+  - 🇺🇸US_152|3.2MB/s|57%|GM-US
+  - 🇺🇸US_154|5.2MB/s|52%|GM-US
+  - 🇺🇸US_92|5.5MB/s|9%|GM-US
+  - 🇺🇸US_93|4.1MB/s|9%|GM-US
+  - 🇺🇸US_95|3.2MB/s|9%|GM-US
+  - 🇺🇸US_96|12.2MB/s|9%|GM-US
+  - 🇺🇸US_97|4.5MB/s|9%|GM-US
+  - 🇺🇸US_98|5.5MB/s|9%|GM-US
+  - 🇺🇸US_103|4.9MB/s|9%|GM-US
+  - 🇺🇸US_104|2.5MB/s|9%|GM-US
+  - 🇺🇸US_105|3.1MB/s|9%|GM-US
+  - 🇺🇸US_106|1.3MB/s|9%|GM-US
+  - 🇺🇸US_107|2.6MB/s|9%|GM-US
+  - 🇺🇸US_108|1.1MB/s|9%|GM-US
+  - 🇺🇸US_109|5.4MB/s|9%|GM-US
+  - 🇺🇸US_111|1.2MB/s|9%|GM-US
+  - 🇺🇸US_114|5.3MB/s|9%|GM-US
+  - 🇺🇸US_115|1.9MB/s|9%|GM-US
+  - 🇺🇸US_140|16.7MB/s|79%|GM-US
+  - 🇺🇸US_147|3.1MB/s|9%|GM-US
+  - 🇺🇸US_148|3.0MB/s|9%|GM-US
+  - 🇺🇸US_156|4.7MB/s|9%|GM-US
+  - 🇺🇸US_157|1.6MB/s|9%|GM-US
+  - 🇺🇸US_158|5.1MB/s|9%|GM-US
 rules:
 - AND,((NETWORK,UDP),(DST-PORT,443)),REJECT
 - DOMAIN-KEYWORD,antigravity,🤖 Gemini-专属专线
